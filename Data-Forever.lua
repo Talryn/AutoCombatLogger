@@ -22,8 +22,8 @@ addon.ZoneMappings = {
     ["Scarlet Enclave"] = { 2856 }, -- Season of Discovery
 
     -- Forever Raids
-    --["Hyjal Summit"] = {},
-    --["Barrow Deeps"] = {},
+    ["Hyjal Summit"] = { 2981 },
+    ["The Barrow Deeps"] = { 3052 },
 
     -- Classic Dungeons
     ["Blackfathom Deeps"] = { 48 },
@@ -62,6 +62,7 @@ addon.ZoneMappings = {
     ["Alterac Valley"] = { 30 },
     ["Arathi Basin"] = { 529 },
     ["Warsong Gulch"] = { 489 },
+    ["Darkspear Islands"] = { 2997 },
 }
 
 addon.InstanceDifficulties = {
@@ -314,74 +315,75 @@ addon.Instances = {
 
 -- Raids to track and the possible raid sizes.
 addon.Raids = {
-    -- Classic Raids
-    ["Molten Core"] = {
+    -- Forever Raids
+    ["Hyjal Summit"] = {
         tier = 1,
         difficulties = {
             ["20"] = true,
-            ["40"] = true,
+        },
+    },
+    ["The Barrow Deeps"] = {
+        tier = 1,
+        difficulties = {
+            ["10"] = true,
         },
     },
     ["Onyxia's Lair"] = {
-        difficulties = {
-            ["20"] = true,
-            ["40"] = true,
-        },
-    },
-    ["Blackwing Lair"] = {
-        tier = 2,
+        tier = 1,
         difficulties = {
             ["40"] = true,
         },
     },
-    ["Zul'Gurub"] = {
-        tier = 2.1,
-        difficulties = {
-            ["20"] = true,
-        },
-    },
-    ["Ahn'Qiraj"] = {
-        tier = 2.5,
-        difficulties = {
-            ["40"] = true,
-        },
-    },
-    ["Ruins of Ahn'Qiraj"] = {
-        tier = 2.5,
-        difficulties = {
-            ["20"] = true,
-        },
-    },
-    ["Naxxramas"] = {
-        tier = 3,
-        difficulties = {
-            ["40"] = true,
-        },
-    },
+
+    -- Classic Raids
+    -- ["Molten Core"] = {
+    --     tier = 1,
+    --     difficulties = {
+    --         ["20"] = true,
+    --         ["40"] = true,
+    --     },
+    -- },
+    -- ["Blackwing Lair"] = {
+    --     tier = 2,
+    --     difficulties = {
+    --         ["40"] = true,
+    --     },
+    -- },
+    -- ["Zul'Gurub"] = {
+    --     tier = 2.1,
+    --     difficulties = {
+    --         ["20"] = true,
+    --     },
+    -- },
+    -- ["Ahn'Qiraj"] = {
+    --     tier = 2.5,
+    --     difficulties = {
+    --         ["40"] = true,
+    --     },
+    -- },
+    -- ["Ruins of Ahn'Qiraj"] = {
+    --     tier = 2.5,
+    --     difficulties = {
+    --         ["20"] = true,
+    --     },
+    -- },
+    -- ["Naxxramas"] = {
+    --     tier = 3,
+    --     difficulties = {
+    --         ["40"] = true,
+    --     },
+    -- },
     -- Season of Discovery
-    ["Scarlet Enclave"] = {
-        tier = 3.5,
-        difficulties = {
-            ["40"] = true,
-        },
-    },
-    -- Forever Raids
-    --["Hyjal Summit"] = {
-    --    tier = 1,
-    --    difficulties = {
-    --        ["20"] = true,
-    --    },
-    --},
-    --["Barrow Deeps"] = {
-    --    tier = 1,
-    --    difficulties = {
-    --        ["10"] = true,
-    --    },
-    --},
+    -- ["Scarlet Enclave"] = {
+    --     tier = 3.5,
+    --     difficulties = {
+    --         ["40"] = true,
+    --     },
+    -- },
 }
 
 addon.Battlegrounds = {
-    "Alterac Valley", "Arathi Basin", "Warsong Gulch"
+    "Alterac Valley", "Arathi Basin", "Warsong Gulch", "Darkspears Island"
 }
 
 addon.Arenas = {
