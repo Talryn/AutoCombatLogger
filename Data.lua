@@ -121,7 +121,7 @@ addon.ZoneMappings = {
     ["Manaforge Omega"] = { 2460, 2462, 2463, 2464, 2465, 2466, 2467, 2471, 2468, 2469, 2470, 2461 },
 
     -- Midnight
-    ["Den of Nalorakk"] = { 2513, 2514 },
+    ["Den of Nalorakk"] = { 2513, 2514, 2564 },
     ["Murder Row"] = { 2433 },
     ["Maisara Caverns"] = { 2501 },
     ["Nexus Point Xenas"] = { 2556 },
